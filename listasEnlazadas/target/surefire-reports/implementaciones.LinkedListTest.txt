@@ -1,24 +1,24 @@
 -------------------------------------------------------------------------------
 Test set: implementaciones.LinkedListTest
 -------------------------------------------------------------------------------
-Tests run: 16, Failures: 4, Errors: 8, Skipped: 0, Time elapsed: 0.206 s <<< FAILURE! -- in implementaciones.LinkedListTest
-implementaciones.LinkedListTest.testRemove_int_Integer -- Time elapsed: 0.014 s <<< ERROR!
+Tests run: 16, Failures: 4, Errors: 8, Skipped: 0, Time elapsed: 0.180 s <<< FAILURE! -- in implementaciones.LinkedListTest
+implementaciones.LinkedListTest.testRemove_int_Integer -- Time elapsed: 0.009 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.remove(LinkedList.java:249)
+	at implementaciones.LinkedList.remove(LinkedList.java:259)
 	at implementaciones.LinkedListTest.testRemove_int_Integer(LinkedListTest.java:178)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testGet_Integer -- Time elapsed: 0.004 s <<< ERROR!
+implementaciones.LinkedListTest.testGet_Integer -- Time elapsed: 0.006 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testGet_Integer(LinkedListTest.java:133)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testGet_Integer(LinkedListTest.java:134)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testSize_String -- Time elapsed: 0.006 s <<< FAILURE!
+implementaciones.LinkedListTest.testSize_String -- Time elapsed: 0.005 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -26,36 +26,36 @@ org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
-	at implementaciones.LinkedListTest.testSize_String(LinkedListTest.java:500)
+	at implementaciones.LinkedListTest.testSize_String(LinkedListTest.java:510)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testGet_String -- Time elapsed: 0.006 s <<< ERROR!
+implementaciones.LinkedListTest.testGet_String -- Time elapsed: 0.005 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testGet_String(LinkedListTest.java:396)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testGet_String(LinkedListTest.java:402)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testRemove_int_String -- Time elapsed: 0.005 s <<< ERROR!
+implementaciones.LinkedListTest.testRemove_int_String -- Time elapsed: 0.012 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.remove(LinkedList.java:249)
-	at implementaciones.LinkedListTest.testRemove_int_String(LinkedListTest.java:438)
+	at implementaciones.LinkedList.remove(LinkedList.java:259)
+	at implementaciones.LinkedListTest.testRemove_int_String(LinkedListTest.java:445)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testAppend_Integer -- Time elapsed: 0.003 s <<< ERROR!
+implementaciones.LinkedListTest.testAppend_Integer -- Time elapsed: 0.007 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testAppend_Integer(LinkedListTest.java:35)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testAppend_Integer(LinkedListTest.java:37)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testEmpty_String -- Time elapsed: 0.005 s <<< FAILURE!
+implementaciones.LinkedListTest.testEmpty_String -- Time elapsed: 0.006 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -63,12 +63,12 @@ org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
 	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
-	at implementaciones.LinkedListTest.testEmpty_String(LinkedListTest.java:481)
+	at implementaciones.LinkedListTest.testEmpty_String(LinkedListTest.java:489)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testSize_Integer -- Time elapsed: 0.003 s <<< FAILURE!
+implementaciones.LinkedListTest.testSize_Integer -- Time elapsed: 0.006 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -76,12 +76,12 @@ org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
-	at implementaciones.LinkedListTest.testSize_Integer(LinkedListTest.java:241)
+	at implementaciones.LinkedListTest.testSize_Integer(LinkedListTest.java:244)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testEmpty_Integer -- Time elapsed: 0.004 s <<< FAILURE!
+implementaciones.LinkedListTest.testEmpty_Integer -- Time elapsed: 0.005 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -89,31 +89,31 @@ org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
 	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
-	at implementaciones.LinkedListTest.testEmpty_Integer(LinkedListTest.java:222)
+	at implementaciones.LinkedListTest.testEmpty_Integer(LinkedListTest.java:223)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testInsert_String -- Time elapsed: 0.003 s <<< ERROR!
+implementaciones.LinkedListTest.testInsert_String -- Time elapsed: 0.011 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testInsert_String(LinkedListTest.java:336)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testInsert_String(LinkedListTest.java:341)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testAppend_String -- Time elapsed: 0.003 s <<< ERROR!
+implementaciones.LinkedListTest.testAppend_String -- Time elapsed: 0.006 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testAppend_String(LinkedListTest.java:299)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testAppend_String(LinkedListTest.java:303)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 
-implementaciones.LinkedListTest.testInsert_Integer -- Time elapsed: 0.003 s <<< ERROR!
+implementaciones.LinkedListTest.testInsert_Integer -- Time elapsed: 0.004 s <<< ERROR!
 excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testInsert_Integer(LinkedListTest.java:73)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testInsert_Integer(LinkedListTest.java:74)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)

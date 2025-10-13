@@ -1,4 +1,9 @@
 implementaciones\LinkedList$ListIterator.class
-implementaciones\LinkedList$NodoSimple.class
-implementaciones\LinkedList$Node.class
+implementaciones\DoubleLinkedList$NodoDoble.class
+implementaciones\LinkedListQueue.class
 implementaciones\LinkedList.class
+implementaciones\DoubleLinkedList$ListIterator.class
+implementaciones\LinkedListStack.class
+implementaciones\LinkedList$NodoSimple.class
+implementaciones\DoubleLinkedList.class
+implementaciones\LinkedList$Node.class

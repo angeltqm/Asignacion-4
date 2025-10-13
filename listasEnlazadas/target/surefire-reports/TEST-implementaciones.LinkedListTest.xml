@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="implementaciones.LinkedListTest" time="0.206" tests="16" errors="8" skipped="0" failures="4">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="implementaciones.LinkedListTest" time="0.18" tests="16" errors="8" skipped="0" failures="4">
   <properties>
     <property name="java.specification.version" value="22"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="US"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
-    <property name="sun.java.command" value="C:\Users\smile\AppData\Local\Temp\surefire10639467862608587110\surefirebooter-20250930222619421_3.jar C:\Users\smile\AppData\Local\Temp\surefire10639467862608587110 2025-09-30T22-26-19_181-jvmRun1 surefire-20250930222619421_1tmp surefire_0-20250930222619421_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\smile\AppData\Local\Temp\surefire602342302090073686\surefirebooter-20251013012033889_3.jar C:\Users\smile\AppData\Local\Temp\surefire602342302090073686 2025-10-13T01-20-33_511-jvmRun1 surefire-20251013012033889_1tmp surefire_0-20251013012033889_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\smile\OneDrive\Documents\NetBeansProjects\Listas_267653\listasEnlazadas\target\test-classes;C:\Users\smile\OneDrive\Documents\NetBeansProjects\Listas_267653\listasEnlazadas\target\classes;C:\Users\smile\.m2\repository\com\mycompany\listaInterfaces\1.0-SNAPSHOT\listaInterfaces-1.0-SNAPSHOT.jar;C:\Users\smile\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\smile\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\smile\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\smile\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\smile\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\smile\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\smile\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\smile\AppData\Local\Temp\surefire10639467862608587110\surefirebooter-20250930222619421_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\smile\AppData\Local\Temp\surefire602342302090073686\surefirebooter-20251013012033889_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="22.0.2+9-70"/>
@@ -51,7 +51,7 @@
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Calibre2\;C:\Program Files\nodejs\;C:\Program Files\dotnet\;C:\Users\smile\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\smile\AppData\Local\Programs\Python\Python313\;C:\Users\smile\AppData\Local\Microsoft\WindowsApps;C:\Users\smile\AppData\Local\spicetify;C:\Program Files\JetBrains\PyCharm Community Edition 2022.3.2\bin;C:\Users\smile\AppData\Roaming\npm;C:\Users\smile\AppData\Local\GitHubDesktop\bin;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Calibre2\;C:\Program Files\nodejs\;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Users\smile\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\smile\AppData\Local\Programs\Python\Python313\;C:\Users\smile\AppData\Local\Microsoft\WindowsApps;C:\Users\smile\AppData\Local\spicetify;C:\Program Files\JetBrains\PyCharm Community Edition 2022.3.2\bin;C:\Users\smile\AppData\Roaming\npm;C:\Users\smile\AppData\Local\GitHubDesktop\bin;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Oracle Corporation"/>
@@ -59,17 +59,17 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="66.0"/>
   </properties>
-  <testcase name="testIterator_String" classname="implementaciones.LinkedListTest" time="0.055">
+  <testcase name="testIterator_String" classname="implementaciones.LinkedListTest" time="0.006">
     <system-out><![CDATA[Prueba del metodo iterator(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testToString_String" classname="implementaciones.LinkedListTest" time="0.007">
+  <testcase name="testToString_String" classname="implementaciones.LinkedListTest" time="0.005">
     <system-out><![CDATA[Prueba del metodo toString(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testRemove_int_Integer" classname="implementaciones.LinkedListTest" time="0.014">
+  <testcase name="testRemove_int_Integer" classname="implementaciones.LinkedListTest" time="0.009">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.remove(LinkedList.java:249)
+	at implementaciones.LinkedList.remove(LinkedList.java:259)
 	at implementaciones.LinkedListTest.testRemove_int_Integer(LinkedListTest.java:178)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -78,10 +78,10 @@
     <system-out><![CDATA[Prueba del metodo remove(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testGet_Integer" classname="implementaciones.LinkedListTest" time="0.004">
+  <testcase name="testGet_Integer" classname="implementaciones.LinkedListTest" time="0.006">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testGet_Integer(LinkedListTest.java:133)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testGet_Integer(LinkedListTest.java:134)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -89,11 +89,11 @@
     <system-out><![CDATA[Prueba del metodo get(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testToString_Integer" classname="implementaciones.LinkedListTest" time="0.002">
+  <testcase name="testToString_Integer" classname="implementaciones.LinkedListTest" time="0.004">
     <system-out><![CDATA[Prueba del metodo toString(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testSize_String" classname="implementaciones.LinkedListTest" time="0.006">
+  <testcase name="testSize_String" classname="implementaciones.LinkedListTest" time="0.005">
     <failure message="expected: &lt;1&gt; but was: &lt;0&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -101,7 +101,7 @@
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
-	at implementaciones.LinkedListTest.testSize_String(LinkedListTest.java:500)
+	at implementaciones.LinkedListTest.testSize_String(LinkedListTest.java:510)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -109,10 +109,10 @@
     <system-out><![CDATA[Prueba del metodo size(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testGet_String" classname="implementaciones.LinkedListTest" time="0.006">
+  <testcase name="testGet_String" classname="implementaciones.LinkedListTest" time="0.005">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testGet_String(LinkedListTest.java:396)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testGet_String(LinkedListTest.java:402)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -120,10 +120,10 @@
     <system-out><![CDATA[Prueba del metodo get(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testRemove_int_String" classname="implementaciones.LinkedListTest" time="0.005">
+  <testcase name="testRemove_int_String" classname="implementaciones.LinkedListTest" time="0.012">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.remove(LinkedList.java:249)
-	at implementaciones.LinkedListTest.testRemove_int_String(LinkedListTest.java:438)
+	at implementaciones.LinkedList.remove(LinkedList.java:259)
+	at implementaciones.LinkedListTest.testRemove_int_String(LinkedListTest.java:445)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -131,10 +131,10 @@
     <system-out><![CDATA[Prueba del metodo remove(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testAppend_Integer" classname="implementaciones.LinkedListTest" time="0.003">
+  <testcase name="testAppend_Integer" classname="implementaciones.LinkedListTest" time="0.007">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testAppend_Integer(LinkedListTest.java:35)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testAppend_Integer(LinkedListTest.java:37)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -142,11 +142,11 @@
     <system-out><![CDATA[Prueba del metodo append(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testIterator_Integer" classname="implementaciones.LinkedListTest" time="0.002">
+  <testcase name="testIterator_Integer" classname="implementaciones.LinkedListTest" time="0.004">
     <system-out><![CDATA[Prueba del metodo iterator(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testEmpty_String" classname="implementaciones.LinkedListTest" time="0.005">
+  <testcase name="testEmpty_String" classname="implementaciones.LinkedListTest" time="0.006">
     <failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -154,7 +154,7 @@
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
 	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
-	at implementaciones.LinkedListTest.testEmpty_String(LinkedListTest.java:481)
+	at implementaciones.LinkedListTest.testEmpty_String(LinkedListTest.java:489)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -162,7 +162,7 @@
     <system-out><![CDATA[Prueba del metodo empty(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testSize_Integer" classname="implementaciones.LinkedListTest" time="0.003">
+  <testcase name="testSize_Integer" classname="implementaciones.LinkedListTest" time="0.006">
     <failure message="expected: &lt;1&gt; but was: &lt;0&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -170,7 +170,7 @@
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
-	at implementaciones.LinkedListTest.testSize_Integer(LinkedListTest.java:241)
+	at implementaciones.LinkedListTest.testSize_Integer(LinkedListTest.java:244)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -178,7 +178,7 @@
     <system-out><![CDATA[Prueba del metodo size(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testEmpty_Integer" classname="implementaciones.LinkedListTest" time="0.004">
+  <testcase name="testEmpty_Integer" classname="implementaciones.LinkedListTest" time="0.005">
     <failure message="expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -186,7 +186,7 @@
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
 	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
 	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
-	at implementaciones.LinkedListTest.testEmpty_Integer(LinkedListTest.java:222)
+	at implementaciones.LinkedListTest.testEmpty_Integer(LinkedListTest.java:223)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -194,10 +194,10 @@
     <system-out><![CDATA[Prueba del metodo empty(), de la clase LinkedList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert_String" classname="implementaciones.LinkedListTest" time="0.003">
+  <testcase name="testInsert_String" classname="implementaciones.LinkedListTest" time="0.011">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testInsert_String(LinkedListTest.java:336)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testInsert_String(LinkedListTest.java:341)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -205,10 +205,10 @@
     <system-out><![CDATA[Prueba del metodo insert(), de la clase LinkedList, de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testAppend_String" classname="implementaciones.LinkedListTest" time="0.003">
+  <testcase name="testAppend_String" classname="implementaciones.LinkedListTest" time="0.006">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testAppend_String(LinkedListTest.java:299)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testAppend_String(LinkedListTest.java:303)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
@@ -216,10 +216,10 @@
     <system-out><![CDATA[Prueba del metodo append(), de la clase LinkedList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert_Integer" classname="implementaciones.LinkedListTest" time="0.003">
+  <testcase name="testInsert_Integer" classname="implementaciones.LinkedListTest" time="0.004">
     <error message="Lista vacia" type="excepciones.ListException"><![CDATA[excepciones.ListException: Lista vacia
-	at implementaciones.LinkedList.get(LinkedList.java:224)
-	at implementaciones.LinkedListTest.testInsert_Integer(LinkedListTest.java:73)
+	at implementaciones.LinkedList.get(LinkedList.java:233)
+	at implementaciones.LinkedListTest.testInsert_Integer(LinkedListTest.java:74)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)

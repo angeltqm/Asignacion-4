@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="implementaciones.ArrayListTest" time="0.209" tests="16" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="implementaciones.ArrayListTest" time="0.322" tests="16" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="22"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="US"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
-    <property name="sun.java.command" value="C:\Users\smile\AppData\Local\Temp\surefire9616862711909273031\surefirebooter-20251003202930378_3.jar C:\Users\smile\AppData\Local\Temp\surefire9616862711909273031 2025-10-03T20-29-30_048-jvmRun1 surefire-20251003202930378_1tmp surefire_0-20251003202930378_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\smile\AppData\Local\Temp\surefire2460489632776185288\surefirebooter-20251013010741136_3.jar C:\Users\smile\AppData\Local\Temp\surefire2460489632776185288 2025-10-13T01-07-40_755-jvmRun1 surefire-20251013010741136_1tmp surefire_0-20251013010741136_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\smile\OneDrive\Documents\NetBeansProjects\Listas_267653\listaArreglo\target\test-classes;C:\Users\smile\OneDrive\Documents\NetBeansProjects\Listas_267653\listaArreglo\target\classes;C:\Users\smile\.m2\repository\com\mycompany\listaInterfaces\1.0-SNAPSHOT\listaInterfaces-1.0-SNAPSHOT.jar;C:\Users\smile\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\smile\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\smile\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\smile\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\smile\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\smile\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\smile\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\smile\AppData\Local\Temp\surefire9616862711909273031\surefirebooter-20251003202930378_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\smile\AppData\Local\Temp\surefire2460489632776185288\surefirebooter-20251013010741136_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="22.0.2+9-70"/>
@@ -59,15 +59,15 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="66.0"/>
   </properties>
-  <testcase name="testIterator_String" classname="implementaciones.ArrayListTest" time="0.054">
+  <testcase name="testIterator_String" classname="implementaciones.ArrayListTest" time="0.066">
     <system-out><![CDATA[Prueba del metodo iterator(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testToString_String" classname="implementaciones.ArrayListTest" time="0.008">
+  <testcase name="testToString_String" classname="implementaciones.ArrayListTest" time="0.022">
     <system-out><![CDATA[Prueba del metodo toString(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testRemove_int_Integer" classname="implementaciones.ArrayListTest" time="0.008">
+  <testcase name="testRemove_int_Integer" classname="implementaciones.ArrayListTest" time="0.011">
     <system-out><![CDATA[Prueba del metodo remove(), de la clase ArrayList<Integer>
 ]]></system-out>
   </testcase>
@@ -79,43 +79,43 @@
     <system-out><![CDATA[Prueba del metodo toString(), de la clase ArrayList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testSize_String" classname="implementaciones.ArrayListTest" time="0.003">
+  <testcase name="testSize_String" classname="implementaciones.ArrayListTest" time="0.004">
     <system-out><![CDATA[Prueba del metodo size(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testGet_String" classname="implementaciones.ArrayListTest" time="0.004">
+  <testcase name="testGet_String" classname="implementaciones.ArrayListTest" time="0.007">
     <system-out><![CDATA[Prueba del metodo get(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testRemove_int_String" classname="implementaciones.ArrayListTest" time="0.004">
+  <testcase name="testRemove_int_String" classname="implementaciones.ArrayListTest" time="0.009">
     <system-out><![CDATA[Prueba del metodo remove(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testAppend_Integer" classname="implementaciones.ArrayListTest" time="0.004">
+  <testcase name="testAppend_Integer" classname="implementaciones.ArrayListTest" time="0.008">
     <system-out><![CDATA[Prueba del metodo append(), de la clase ArrayList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testIterator_Integer" classname="implementaciones.ArrayListTest" time="0.002">
+  <testcase name="testIterator_Integer" classname="implementaciones.ArrayListTest" time="0.004">
     <system-out><![CDATA[Prueba del metodo iterator(), de la clase ArrayList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testEmpty_String" classname="implementaciones.ArrayListTest" time="0.005">
+  <testcase name="testEmpty_String" classname="implementaciones.ArrayListTest" time="0.013">
     <system-out><![CDATA[Prueba del metodo empty(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testSize_Integer" classname="implementaciones.ArrayListTest" time="0.002">
+  <testcase name="testSize_Integer" classname="implementaciones.ArrayListTest" time="0.009">
     <system-out><![CDATA[Prueba del metodo size(), de la clase ArrayList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testEmpty_Integer" classname="implementaciones.ArrayListTest" time="0.002">
+  <testcase name="testEmpty_Integer" classname="implementaciones.ArrayListTest" time="0.004">
     <system-out><![CDATA[Prueba del metodo empty(), de la clase ArrayList<Integer>
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert_String" classname="implementaciones.ArrayListTest" time="0.004">
+  <testcase name="testInsert_String" classname="implementaciones.ArrayListTest" time="0.008">
     <system-out><![CDATA[Prueba del metodo insert(), de la clase ArrayList, de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
-  <testcase name="testAppend_String" classname="implementaciones.ArrayListTest" time="0.003">
+  <testcase name="testAppend_String" classname="implementaciones.ArrayListTest" time="0.004">
     <system-out><![CDATA[Prueba del metodo append(), de la clase ArrayList<String>
 ]]></system-out>
   </testcase>
